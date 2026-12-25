@@ -1,0 +1,20 @@
+# Python & environments
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+dist/
+build/
+*.egg-info/
+
+# Downloaded / generated datasets (reproducible via learn/01_download_real_days.py & 02_build_tensors.ipynb)
+learn/data/
+data/
+*.npz
+*.pt
+*.tar.gz
+
+# Third-party reference PDFs (metadata & links tracked in papers/README.md)
+papers/*.pdf
